@@ -1,0 +1,10 @@
+input{
+    padding: 10px;
+    font-size: 16px;
+}
+button{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+}
