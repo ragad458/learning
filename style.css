@@ -25,3 +25,15 @@ ol{
     color:indigo;
     font-family:'Courier New', Courier, monospace;
 }
+.big-text{
+    font-size: 20px;
+}
+.highlight{
+    background-color: yellow;
+    padding: 5px;
+}
+.warning{
+    color: red;
+    border: 2px solid red;
+    padding: 10px;
+}
